@@ -7,7 +7,7 @@
   'use strict';
 
   // ── Config ──────────────────────────────────────────────────────────────
-  const API_BASE = 'http://localhost:8000'; // was 'https://anand2842-nabhya-ndvi-api.hf.space'
+  const API_BASE = 'https://anand2842-nabhya-ndvi-api.hf.space';
   const GAUGE_CIRCUMFERENCE = 2 * Math.PI * 45; // radius=45 from SVG
 
   // ── State ───────────────────────────────────────────────────────────────
